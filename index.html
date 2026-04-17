@@ -1,0 +1,1029 @@
+<html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Deer Energy — Chauffagiste à Charleroi. Fuite, débouchage, salle de bain. Intervention en 1h.">
+  <title>Deer Energy — Expert Chauffage &amp; Ventilation à Charleroi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: #2D2D2D;
+      background: #FFFFFF;
+      max-width: 100vw;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4 { font-family: 'Oswald', sans-serif; line-height: 1.2; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    img { max-width: 100%; display: block; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    :root {
+      --navy: #000000;
+      --navy-dark: #111111;
+      --navy-light: #222222;
+      --blue-pale: #F5F5F5;
+      --blue-soft: #E8E8E8;
+      --orange: #E1D301;
+      --orange-dark: #C4B900;
+      --white: #FFFFFF;
+      --gray-light: #F4F6F9;
+      --gray-mid: #E8ECF2;
+      --text: #2D2D2D;
+      --text-muted: #6B7280;
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 20px rgba(0,0,0,0.12);
+      --shadow-lg: 0 8px 40px rgba(0,0,0,0.16);
+      --radius-card: 12px;
+      --radius-btn: 50px;
+      --transition: 0.25s ease;
+    }
+
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+    .section-title { font-family: 'Oswald', sans-serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--navy); margin-bottom: 12px; }
+    .section-subtitle { font-size: 1rem; color: var(--text-muted); max-width: 560px; line-height: 1.6; margin-bottom: 40px; }
+    .section-header { text-align: center; }
+    .section-header .section-subtitle { margin: 0 auto 40px; }
+    .tag-line {
+      display: inline-block;
+      background: rgba(0,0,0,0.08);
+      color: var(--navy);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 50px;
+      margin-bottom: 14px;
+    }
+    .tag-line-orange { background: rgba(225,211,1,0.15); color: #a09500; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 15px 28px;
+      border-radius: var(--radius-btn);
+      font-family: 'Open Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all var(--transition);
+      min-height: 52px;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--orange); color: #000; box-shadow: 0 4px 16px rgba(225,211,1,0.35); }
+    .btn-primary:hover { background: var(--orange-dark); transform: translateY(-2px); box-shadow: 0 6px 24px rgba(225,211,1,0.45); }
+    .btn-outline { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,0.7); }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: var(--white); transform: translateY(-2px); }
+    .btn-navy { background: var(--navy); color: var(--white); box-shadow: 0 4px 16px rgba(0,0,0,0.3); }
+    .btn-navy:hover { background: var(--navy-dark); transform: translateY(-2px); }
+
+    .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up:nth-child(2) { transition-delay: 0.1s; }
+    .fade-up:nth-child(3) { transition-delay: 0.2s; }
+    .fade-up:nth-child(4) { transition-delay: 0.3s; }
+    .fade-up:nth-child(5) { transition-delay: 0.4s; }
+    .fade-up:nth-child(6) { transition-delay: 0.5s; }
+    @media (prefers-reduced-motion: reduce) {
+      .fade-up { opacity: 1; transform: none; transition: none; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+    }
+
+    /* BANDEAU URGENCE */
+    .urgence-band { background: var(--orange); color: #000; text-align: center; padding: 10px 20px; font-size: 0.85rem; font-weight: 600; position: relative; z-index: 1000; }
+    .urgence-band a { color: #000; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+    .pulse-dot { display: inline-block; width: 8px; height: 8px; background: var(--white); border-radius: 50%; margin-right: 8px; animation: pulse-dot 1.5s infinite; vertical-align: middle; }
+    @keyframes pulse-dot { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.5); opacity: 0.6; } }
+
+    /* HEADER */
+    .header { position: sticky; top: 0; z-index: 999; background: var(--white); box-shadow: var(--shadow-md); transition: transform 0.35s ease; }
+    .header.hidden { transform: translateY(-100%); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; padding: 0 1rem; height: 64px; max-width: 1200px; margin: 0 auto; }
+    .logo { display: flex; align-items: center; gap: 10px; }
+    .logo-icon { width: 38px; height: 38px; background: var(--navy); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 1.1rem; }
+    .logo-text { font-family: 'Oswald', sans-serif; font-size: 1.4rem; color: var(--navy); letter-spacing: 1px; }
+    .logo-text span { color: var(--orange); }
+    .header-tel { display: flex; align-items: center; gap: 6px; background: var(--orange); color: #000; padding: 8px 16px; border-radius: 50px; font-weight: 600; font-size: 0.85rem; min-height: 48px; transition: all var(--transition); }
+    .header-tel:hover { background: var(--orange-dark); transform: translateY(-1px); }
+    .header-nav { display: none; gap: 28px; }
+    .header-nav a { font-size: 0.9rem; font-weight: 600; color: var(--navy); transition: color var(--transition); position: relative; }
+    .header-nav a::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 0; height: 2px; background: var(--orange); transition: width var(--transition); }
+    .header-nav a:hover { color: var(--orange); }
+    .header-nav a:hover::after { width: 100%; }
+    .header-right { display: flex; align-items: center; gap: 12px; }
+    .btn-devis-header { display: none; background: var(--navy); color: var(--white); padding: 9px 20px; border-radius: 50px; font-size: 0.85rem; font-weight: 600; min-height: 48px; transition: all var(--transition); }
+    .btn-devis-header:hover { background: var(--navy-dark); transform: translateY(-1px); }
+    .hamburger { width: 44px; height: 44px; display: flex; flex-direction: column; justify-content: center; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; height: 2px; background: var(--navy); border-radius: 2px; transition: all 0.3s ease; }
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+    .mobile-menu { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--navy); z-index: 998; flex-direction: column; align-items: center; justify-content: center; gap: 32px; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { color: var(--white); font-family: 'Oswald', sans-serif; font-size: 1.8rem; letter-spacing: 1px; transition: color var(--transition); }
+    .mobile-menu a:hover { color: var(--orange); }
+    .mobile-menu .close-menu { position: absolute; top: 20px; right: 20px; color: var(--white); font-size: 1.5rem; cursor: pointer; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; }
+
+    /* HERO */
+    .hero { position: relative; color: var(--white); padding: 60px 1rem 50px; overflow: hidden; min-height: 560px; display: flex; align-items: center; }
+    .hero-bg { position: absolute; inset: 0; z-index: 0; }
+    .hero-bg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(40,40,40,0.72) 0%, rgba(70,70,70,0.45) 60%, rgba(20,20,20,0.55) 100%); }
+    .hero::before { content: ''; position: absolute; top: -80px; right: -80px; width: 350px; height: 350px; background: rgba(225,211,1,0.08); border-radius: 50%; z-index: 1; }
+    .hero-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; position: relative; z-index: 2; width: 100%; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(225,211,1,0.2); border: 1px solid rgba(225,211,1,0.4); color: #a09500; font-size: 0.78rem; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; padding: 6px 14px; border-radius: 50px; margin-bottom: 16px; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; margin-bottom: 16px; }
+    .hero h1 span { color: var(--orange); }
+    .hero-subtitle { font-size: 1rem; color: rgba(255,255,255,0.85); line-height: 1.7; margin-bottom: 28px; max-width: 520px; }
+    .hero-ctas { display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+    .hero-ctas .btn { justify-content: center; font-size: 1rem; }
+    .hero-trust { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+    .hero-trust-item { display: flex; align-items: center; gap: 6px; font-size: 0.82rem; color: rgba(255,255,255,0.85); }
+    .hero-trust-item .stars { color: #FFD700; letter-spacing: 1px; }
+    .hero-trust-item strong { color: var(--white); }
+    .hero-trust-divider { width: 1px; height: 16px; background: rgba(255,255,255,0.25); }
+    .hero-image-col { position: relative; border-radius: var(--radius-card); overflow: visible; margin-left: 40px; }
+    .hero-image-col img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius-card); display: block; }
+    .hero-badge-float { position: absolute; bottom: -16px; left: 20px; background: var(--white); border-radius: 50px; padding: 8px 20px; display: flex; align-items: center; gap: 8px; box-shadow: var(--shadow-lg); white-space: nowrap; z-index: 2; }
+    .hero-badge-float .dot { width: 8px; height: 8px; background: #22C55E; border-radius: 50%; animation: pulse-dot 1.5s infinite; }
+    .hero-badge-float span { font-size: 0.78rem; font-weight: 600; color: var(--navy); }
+
+    /* TRUST BAR */
+    .trust-bar { background: var(--white); padding: 40px 1rem; border-bottom: 1px solid var(--gray-mid); }
+    .trust-bar-inner { max-width: 1200px; margin: 0 auto; }
+    .trust-badges { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 36px; }
+    .trust-badge { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--gray-mid); border-radius: var(--radius-card); background: var(--gray-light); transition: all var(--transition); }
+    .trust-badge:hover { border-color: var(--navy); box-shadow: var(--shadow-sm); transform: translateY(-2px); }
+    .trust-badge-icon { width: 44px; height: 44px; background: var(--navy); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 1rem; flex-shrink: 0; }
+    .trust-badge-text strong { display: block; font-size: 0.82rem; font-weight: 600; color: var(--navy); line-height: 1.3; }
+    .trust-badge-text span { font-size: 0.72rem; color: var(--text-muted); }
+    .counters { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .counter-item { text-align: center; padding: 20px 16px; background: var(--blue-pale); border-radius: var(--radius-card); border: 1px solid var(--blue-soft); }
+    .counter-number { display: block; font-family: 'Oswald', sans-serif; font-size: 2rem; color: var(--orange); line-height: 1; margin-bottom: 4px; }
+    .counter-label { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+
+    /* SERVICES — horizontal slider mobile */
+    .services { background: var(--white); padding: 70px 1rem; }
+    .services-slider { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 1rem 0; margin-top: 40px; }
+    .services-slider::-webkit-scrollbar { display: none; }
+    .services-slider .service-card { flex: 0 0 85%; scroll-snap-align: start; background: var(--white); border-radius: var(--radius-card); padding: 0; box-shadow: var(--shadow-sm); border: 1px solid var(--gray-mid); transition: all var(--transition); cursor: pointer; overflow: hidden; }
+    .services-slider .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--orange); }
+    .services-slider .service-card:hover .service-icon { background: var(--orange); }
+    .service-card-body { padding: 24px 22px 22px; }
+    .service-img-header { width: 100%; height: 150px; overflow: hidden; flex-shrink: 0; }
+    .service-img-header img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+    .service-card:hover .service-img-header img { transform: scale(1.05); }
+    .service-icon { width: 52px; height: 52px; background: var(--navy); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 1.3rem; margin-bottom: 16px; transition: background var(--transition); }
+    .service-card h3 { font-family: 'Oswald', sans-serif; font-size: 1.1rem; color: var(--navy); margin-bottom: 8px; }
+    .service-card p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px; }
+    .service-link { font-size: 0.85rem; font-weight: 600; color: var(--orange); display: flex; align-items: center; gap: 6px; transition: gap var(--transition); }
+    .service-card:hover .service-link { gap: 10px; }
+    .services-swipe-hint { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 12px; font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+    .services-swipe-hint i { color: var(--orange); }
+    .slider-dots { display: flex; justify-content: center; gap: 0.5rem; margin-top: 1rem; }
+    .slider-dots .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--navy); opacity: 0.3; transition: opacity 0.3s, width 0.3s; }
+    .slider-dots .dot.active { opacity: 1; width: 20px; border-radius: 4px; }
+    @media (min-width: 768px) {
+      .services-slider { display: grid; grid-template-columns: repeat(3, 1fr); overflow-x: visible; scroll-snap-type: none; gap: 20px; }
+      .services-slider .service-card { flex: none; }
+      .slider-dots { display: none; }
+      .services-swipe-hint { display: none; }
+    }
+
+    /* URGENCE 24/7 */
+    .urgence-section { background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #0d0d0d 100%); color: var(--white); padding: 60px 1rem; text-align: center; position: relative; overflow: hidden; }
+    .urgence-section::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 600px; height: 600px; background: radial-gradient(circle, rgba(225,211,1,0.08) 0%, transparent 70%); pointer-events: none; }
+    .urgence-section .tag-line { background: rgba(225,211,1,0.2); color: #a09500; border: 1px solid rgba(225,211,1,0.3); }
+    .urgence-section h2 { color: var(--white); margin-bottom: 16px; font-size: clamp(1.8rem, 4vw, 2.8rem); }
+    .urgence-section > .container > p { color: rgba(255,255,255,0.8); font-size: 1rem; line-height: 1.6; max-width: 500px; margin: 0 auto 32px; }
+    .urgence-tel { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 28px; }
+    .urgence-tel-number { font-family: 'Oswald', sans-serif; font-size: clamp(2rem, 6vw, 3rem); color: var(--orange); letter-spacing: 2px; text-decoration: none; display: block; }
+    .urgence-tel-sub { font-size: 0.85rem; color: rgba(255,255,255,0.6); }
+    .urgence-features { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 32px; }
+    .urgence-feature { display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 50px; padding: 8px 16px; font-size: 0.82rem; color: rgba(255,255,255,0.9); }
+    .urgence-feature i { color: var(--orange); }
+
+    /* GALERIE */
+    .realisations { padding: 70px 1rem; background: var(--white); border-top: 1px solid var(--gray-mid); }
+    .galerie-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 40px; }
+    .galerie-item { border-radius: var(--radius-card); overflow: hidden; position: relative; aspect-ratio: 4/3; }
+    .galerie-item:first-child { grid-column: 1 / -1; aspect-ratio: 16/7; }
+    .galerie-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+    .galerie-item:hover img { transform: scale(1.05); }
+    .galerie-overlay { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, transparent 55%); opacity: 0; transition: var(--transition); display: flex; align-items: flex-end; padding: 1.25rem; }
+    .galerie-item:hover .galerie-overlay { opacity: 1; }
+    .galerie-overlay span { color: var(--white); font-family: 'Oswald', sans-serif; font-size: 0.85rem; letter-spacing: 0.05em; }
+    .galerie-label { position: absolute; top: 10px; left: 10px; background: var(--orange); color: var(--white); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 10px; border-radius: 50px; z-index: 2; }
+    @media (min-width: 769px) {
+      .galerie-grid { grid-template-columns: repeat(3, 1fr); }
+      .galerie-item:first-child { grid-column: span 2; aspect-ratio: 4/3; }
+    }
+
+    /* AVANT / APRES */
+    .avant-apres-section { padding: 70px 1rem; background: var(--white); border-top: 1px solid var(--gray-mid); }
+    .before-after { position: relative; max-width: 700px; margin: 40px auto 0; border-radius: var(--radius-card); overflow: hidden; aspect-ratio: 16/10; box-shadow: var(--shadow-lg); }
+    .before-after .img-wrapper { position: absolute; inset: 0; }
+    .before-after .img-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+    .before-after .before-wrapper { z-index: 1; clip-path: inset(0 50% 0 0); }
+    .before-after .after-wrapper { z-index: 0; }
+    .before-after .slider-line { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: white; z-index: 3; transform: translateX(-50%); pointer-events: none; }
+    .before-after .slider-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 48px; height: 48px; background: white; border-radius: 50%; z-index: 4; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(0,0,0,0.3); pointer-events: none; font-size: 1.2rem; color: var(--navy); }
+    .before-after input[type="range"] { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 5; opacity: 0; cursor: ew-resize; margin: 0; }
+    .before-after .ba-label { position: absolute; bottom: 1rem; padding: 0.35rem 0.75rem; background: rgba(0,0,0,0.6); color: white; border-radius: 0.5rem; font-size: 0.8rem; font-weight: 600; z-index: 2; }
+    .before-after .ba-label-before { left: 1rem; }
+    .before-after .ba-label-after { right: 1rem; }
+
+    /* TEMOIGNAGES MARQUEE */
+    .temoignages { background: var(--white); padding: 70px 0; overflow: hidden; border-top: 1px solid var(--gray-mid); }
+    .temo-header { padding: 0 1rem; max-width: 1200px; margin: 0 auto 40px; }
+    .testimonials-track-wrapper { overflow: hidden; position: relative; padding: 2rem 0; }
+    .testimonials-track-wrapper::before, .testimonials-track-wrapper::after { content: ''; position: absolute; top: 0; bottom: 0; width: 80px; z-index: 2; pointer-events: none; }
+    .testimonials-track-wrapper::before { left: 0; background: linear-gradient(to right, var(--white), transparent); }
+    .testimonials-track-wrapper::after { right: 0; background: linear-gradient(to left, var(--white), transparent); }
+    .testimonials-track { display: flex; gap: 1.25rem; width: max-content; animation: marquee 45s linear infinite; }
+    .testimonials-track:hover { animation-play-state: paused; }
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .testimonial-card { flex: 0 0 300px; background: var(--white); border-radius: var(--radius-card); padding: 1.5rem; box-shadow: var(--shadow-sm); border: 1px solid var(--gray-mid); transition: box-shadow var(--transition); }
+    .testimonial-card:hover { box-shadow: var(--shadow-md); }
+    .testimonial-stars { color: #FFD700; font-size: 0.95rem; letter-spacing: 1px; margin-bottom: 0.75rem; }
+    .testimonial-text { font-size: 0.875rem; color: var(--text); line-height: 1.65; font-style: italic; margin-bottom: 1rem; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; position: relative; }
+    .testimonial-text::before { content: '\201C'; font-size: 2.5rem; color: var(--orange); opacity: 0.2; font-family: Georgia, serif; line-height: 1; position: absolute; top: -8px; left: -4px; }
+    .testimonial-author { display: flex; align-items: center; gap: 10px; }
+    .testimonial-avatar { width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-family: 'Oswald', sans-serif; font-size: 0.85rem; flex-shrink: 0; }
+    .ta1 { background: #1B3A6B; } .ta2 { background: #2D6A4F; } .ta3 { background: #7C3AED; } .ta4 { background: #C2410C; } .ta5 { background: #0369A1; } .ta6 { background: #065F46; }
+    .testimonial-author strong { display: block; font-size: 0.82rem; color: var(--navy); font-weight: 600; }
+    .testimonial-author span { font-size: 0.72rem; color: var(--text-muted); }
+
+    /* ZONE */
+    .zone { padding: 70px 1rem; background: var(--white); border-top: 1px solid var(--gray-mid); }
+    .zone-text { font-size: 0.95rem; color: var(--text-muted); line-height: 1.6; max-width: 560px; margin-bottom: 32px; }
+    .zone-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .zone-pill { display: flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 50px; background: var(--blue-pale); border: 1px solid var(--blue-soft); font-size: 0.85rem; font-weight: 600; color: var(--navy); transition: all var(--transition); min-height: 40px; }
+    .zone-pill:hover { background: var(--navy); color: var(--white); border-color: var(--navy); }
+    .zone-pill i { color: var(--orange); font-size: 0.7rem; }
+    .zone-pill:hover i { color: rgba(255,255,255,0.7); }
+
+    /* DEVIS */
+    .devis { background: var(--white); padding: 70px 1rem; border-top: 1px solid var(--gray-mid); }
+    .devis-inner { max-width: 620px; margin: 0 auto; }
+    .devis-card { background: var(--white); border-radius: 16px; padding: 36px 28px; box-shadow: var(--shadow-md); border: 1px solid var(--gray-mid); }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--navy); margin-bottom: 8px; }
+    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 13px 16px; border: 2px solid var(--gray-mid); border-radius: 8px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; color: var(--text); background: var(--white); transition: border-color var(--transition); outline: none; appearance: none; min-height: 48px; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--navy); box-shadow: 0 0 0 3px rgba(0,0,0,0.1); }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-row { display: grid; grid-template-columns: 1fr; gap: 0; }
+    .form-submit { width: 100%; justify-content: center; font-size: 1rem; min-height: 52px; }
+    .form-note { text-align: center; font-size: 0.78rem; color: var(--text-muted); margin-top: 12px; display: flex; align-items: center; justify-content: center; gap: 6px; }
+    .form-note i { color: #22C55E; }
+
+    /* FAQ */
+    .faq { padding: 70px 1rem; background: var(--white); border-top: 1px solid var(--gray-mid); }
+    .faq-list { max-width: 760px; margin: 0 auto; }
+    .faq-item { border: 1px solid var(--gray-mid); border-radius: var(--radius-card); margin-bottom: 12px; overflow: hidden; transition: box-shadow var(--transition); }
+    .faq-item:hover { box-shadow: var(--shadow-sm); }
+    .faq-item.open { box-shadow: var(--shadow-md); border-color: var(--navy); }
+    .faq-question { width: 100%; padding: 18px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--white); text-align: left; cursor: pointer; transition: background var(--transition); min-height: 60px; }
+    .faq-item.open .faq-question { background: var(--navy); }
+    .faq-question-text { font-size: 0.92rem; font-weight: 600; color: var(--navy); transition: color var(--transition); }
+    .faq-item.open .faq-question-text { color: var(--white); }
+    .faq-icon { width: 28px; height: 28px; border-radius: 50%; background: var(--gray-light); display: flex; align-items: center; justify-content: center; color: var(--navy); font-size: 0.75rem; flex-shrink: 0; transition: all var(--transition); }
+    .faq-item.open .faq-icon { background: var(--orange); color: var(--white); transform: rotate(45deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; padding: 0 20px; }
+    .faq-answer p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; padding: 16px 0; }
+    .faq-item.open .faq-answer { max-height: 200px; }
+
+    /* FOOTER */
+    .footer { background: var(--navy); color: rgba(255,255,255,0.8); padding: 50px 1rem 0; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 36px; padding-bottom: 40px; }
+    .footer-brand .logo-text { color: var(--white); }
+    .footer-brand p { font-size: 0.88rem; color: rgba(255,255,255,0.6); line-height: 1.6; margin: 14px 0 20px; max-width: 280px; }
+    .footer-socials { display: flex; gap: 10px; }
+    .footer-social { width: 40px; height: 40px; border-radius: 8px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.7); font-size: 0.9rem; transition: all var(--transition); }
+    .footer-social:hover { background: var(--orange); border-color: var(--orange); color: var(--white); }
+    .footer-col h4 { font-family: 'Oswald', sans-serif; font-size: 0.85rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--white); margin-bottom: 16px; }
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a { font-size: 0.88rem; color: rgba(255,255,255,0.6); transition: color var(--transition); }
+    .footer-col ul li a:hover { color: var(--orange); }
+    .footer-contact-item { display: flex; align-items: flex-start; gap: 10px; font-size: 0.88rem; color: rgba(255,255,255,0.7); margin-bottom: 12px; line-height: 1.5; }
+    .footer-contact-item i { color: var(--orange); margin-top: 2px; flex-shrink: 0; width: 14px; }
+    .footer-horaires { font-size: 0.82rem; color: rgba(255,255,255,0.6); line-height: 1.7; }
+    .footer-horaires strong { color: rgba(255,255,255,0.85); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding: 18px 0; display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; }
+    .footer-bottom p { font-size: 0.78rem; color: rgba(255,255,255,0.4); }
+    .footer-legal { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+    .footer-legal a { font-size: 0.78rem; color: rgba(255,255,255,0.4); transition: color var(--transition); }
+    .footer-legal a:hover { color: rgba(255,255,255,0.7); }
+
+    /* RESPONSIVE */
+    @media (min-width: 768px) {
+      .header-nav { display: flex; }
+      .btn-devis-header { display: inline-flex; }
+      .hamburger { display: none; }
+      .hero-inner { grid-template-columns: 1fr 1fr; gap: 60px; }
+      .hero-ctas { flex-direction: row; }
+      .trust-badges { grid-template-columns: repeat(4, 1fr); }
+      .counters { grid-template-columns: repeat(4, 1fr); }
+      .form-row { grid-template-columns: 1fr 1fr; gap: 16px; }
+      .footer-inner { grid-template-columns: 1.5fr 1fr 1fr 1fr; }
+      .footer-bottom { flex-direction: row; justify-content: space-between; text-align: left; }
+    }
+    @media (min-width: 1200px) {
+      .hero { padding: 80px 2rem; }
+      .counters { gap: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="urgence-band">
+    <span class="pulse-dot"></span>
+    URGENCE CHAUFFAGE 24H/7J —&nbsp;
+    <a href="tel:+32 487 59 95 45">+32 487 59 95 45 → APPELER MAINTENANT</a>
+  </div>
+
+  <header class="header" id="mainHeader">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="Deer Energy - Accueil">
+        <img src="deer-energy-imgs/logo-gold.png" alt="Deer Energy" style="height:64px;width:auto;">
+      </a>
+      <nav class="header-nav" aria-label="Navigation principale">
+        <a href="#services">Services</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#temoignages">Avis</a>
+        <a href="#zone">Zone</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-right">
+        <a href="tel:+32 487 59 95 45" class="header-tel" aria-label="Appeler Deer Energy">
+          <i class="fa-solid fa-phone"></i>
+          +32 487 59 95 45
+        </a>
+        <a href="#devis" class="btn-devis-header">Devis gratuit</a>
+        <div class="hamburger" id="hamburgerBtn" aria-label="Ouvrir le menu" role="button" tabindex="0" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile">
+    <button class="close-menu" id="closeMenuBtn" aria-label="Fermer le menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <a href="#services">Services</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#temoignages">Avis clients</a>
+    <a href="#zone">Zone</a>
+    <a href="#devis">Devis gratuit</a>
+    <a href="tel:+32 487 59 95 45" class="btn btn-primary" style="font-size:1rem;">
+      <i class="fa-solid fa-phone"></i> Appeler
+    </a>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg">
+        <img src="deer-energy-imgs/equipe-hero.png" alt="Deer Energy — Chauffagiste expert à Charleroi" loading="eager">
+      </div>
+      <div class="hero-inner container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-shield-halved"></i>
+            Expert chauffage &amp; ventilation
+          </div>
+          <h1 id="hero-title">Votre expert chauffage &amp;<br>ventilation à <span>Charleroi</span></h1>
+          <p class="hero-subtitle">Deer-Energy accompagne les particuliers et professionnels dans l'installation, l'entretien et l'optimisation de leurs systèmes de chauffage et de ventilation.</p>
+          <div class="hero-ctas">
+            <a href="tel:+32 487 59 95 45" class="btn btn-primary">
+              <i class="fa-solid fa-phone"></i> Appeler maintenant
+            </a>
+            <a href="#devis" class="btn btn-outline">
+              <i class="fa-regular fa-file-lines"></i> Devis gratuit
+            </a>
+          </div>
+          <div class="hero-trust">
+            <div class="hero-trust-item">
+              <span class="stars">★★★★★</span>
+              <strong>4,9/5</strong>
+            </div>
+            <div class="hero-trust-divider"></div>
+            <div class="hero-trust-item">
+              <i class="fa-solid fa-users"></i>
+              <strong>26</strong>&nbsp;avis Google
+            </div>
+            <div class="hero-trust-divider"></div>
+            <div class="hero-trust-item">
+              <i class="fa-regular fa-calendar"></i>
+              <strong>15 ans</strong>&nbsp;d'expérience
+            </div>
+          </div>
+        </div>
+        <div class="hero-image-col">
+          <img src="deer-energy-imgs/equipe-van.jpg" alt="Équipe Deer Energy Charleroi" style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:12px; display:block;">
+          <div class="hero-badge-float">
+            <div class="dot"></div>
+            <span>Disponible maintenant · Devis gratuit</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust-bar" id="certifications">
+      <div class="trust-bar-inner">
+        <div class="trust-badges fade-up">
+          <div class="trust-badge">
+            <div class="trust-badge-icon"><i class="fa-solid fa-certificate"></i></div>
+            <div class="trust-badge-text"><strong>Certified Pro</strong><span>Expert chauffage &amp; ventilation</span></div>
+          </div>
+          <div class="trust-badge">
+            <div class="trust-badge-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="trust-badge-text"><strong>Multi-compétences</strong><span>Chauffage, électricité, plomberie</span></div>
+          </div>
+          <div class="trust-badge">
+            <div class="trust-badge-icon"><i class="fa-solid fa-map-pin"></i></div>
+            <div class="trust-badge-text"><strong>Artisan local</strong><span>Basé à Charleroi, Belgique</span></div>
+          </div>
+          <div class="trust-badge">
+            <div class="trust-badge-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="trust-badge-text"><strong>Garantie décennale</strong><span>Travaux assurés 10 ans</span></div>
+          </div>
+        </div>
+        <div class="counters fade-up">
+          <div class="counter-item">
+            <span class="counter-number" data-target="850" data-suffix="+">0</span>
+            <span class="counter-label">Clients satisfaits</span>
+          </div>
+          <div class="counter-item">
+            <span class="counter-number" data-target="4.9" data-suffix="★" data-decimal="true">0</span>
+            <span class="counter-label">Note moyenne</span>
+          </div>
+          <div class="counter-item">
+            <span class="counter-number" data-target="15" data-suffix="ans">0</span>
+            <span class="counter-label">D'expérience</span>
+          </div>
+          <div class="counter-item">
+            <span class="counter-number" data-target="24" data-suffix="/7">0</span>
+            <span class="counter-label">Disponibilité</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="tag-line tag-line-orange">Nos prestations</span>
+          <h2 class="section-title" id="services-title">Nos expertises chauffage &amp; énergie</h2>
+          <p class="section-subtitle">Installation, entretien et dépannage de vos systèmes de chauffage, ventilation, plomberie et électricité à Charleroi et alentours.</p>
+        </div>
+        <div class="services-slider" id="servicesSlider">
+          <div class="service-card">
+            <div class="service-img-header"><img src="deer-energy-imgs/service-chaudiere.jpg" alt="Installation chaudière Charleroi" loading="lazy"></div>
+            <div class="service-card-body">
+              <div class="service-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+              <h3>Installation Chaudière</h3>
+              <p>Installation et remplacement de chaudières gaz, mazout et pompes à chaleur</p>
+              <span class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-img-header"><img src="deer-energy-imgs/service-entretien.jpg" alt="Entretien chauffage Charleroi" loading="lazy"></div>
+            <div class="service-card-body">
+              <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <h3>Entretien Chauffage</h3>
+              <p>Entretien annuel, révision et diagnostic de vos installations</p>
+              <span class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-img-header"><img src="deer-energy-imgs/service-ventilation.jpg" alt="Ventilation VMC Charleroi" loading="lazy"></div>
+            <div class="service-card-body">
+              <div class="service-icon"><i class="fa-solid fa-wind"></i></div>
+              <h3>Ventilation</h3>
+              <p>Installation et entretien VMC, VMC double flux et systèmes de ventilation</p>
+              <span class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-img-header"><img src="deer-energy-imgs/service-plomberie.jpg" alt="Plomberie Charleroi" loading="lazy"></div>
+            <div class="service-card-body">
+              <div class="service-icon"><i class="fa-solid fa-faucet-drip"></i></div>
+              <h3>Plomberie</h3>
+              <p>Travaux de plomberie, pose douche italienne, tuyauterie et sanitaires</p>
+              <span class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-img-header"><img src="deer-energy-imgs/service-electricite.jpg" alt="Électricité Charleroi" loading="lazy"></div>
+            <div class="service-card-body">
+              <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
+              <h3>Électricité</h3>
+              <p>Installation et mise aux normes électriques pour particuliers et professionnels</p>
+              <span class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+          <div class="service-card">
+            <div class="service-img-header"><img src="deer-energy-imgs/service-depannage.jpg" alt="Dépannage urgent Charleroi" loading="lazy"></div>
+            <div class="service-card-body">
+              <div class="service-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+              <h3>Dépannage Urgent</h3>
+              <p>Intervention rapide pour toutes vos urgences chauffage et plomberie</p>
+              <span class="service-link">En savoir plus <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </div>
+        <div class="services-swipe-hint"><i class="fa-solid fa-hand-pointer"></i> Faites glisser pour voir tous les services</div>
+        <div class="slider-dots" id="serviceDots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+      </div>
+    </section>
+
+    <!-- URGENCE 24/7 -->
+    <section class="urgence-section" aria-labelledby="urgence-title">
+      <div class="container">
+        <span class="tag-line">Disponible maintenant</span>
+        <h2 id="urgence-title">Urgence chauffage ou plomberie ?<br>On répond en 5 minutes.</h2>
+        <p>Panne de chauffage, fuite d'eau ou problème électrique ? Notre équipe est mobilisable immédiatement, de jour comme de nuit.</p>
+        <div class="urgence-tel">
+          <a href="tel:+32 487 59 95 45" class="urgence-tel-number">+32 487 59 95 45</a>
+          <span class="urgence-tel-sub">Appel non surtaxé · Gratuit depuis un mobile</span>
+        </div>
+        <a href="tel:+32 487 59 95 45" class="btn btn-primary" style="font-size:1.05rem; padding: 16px 36px;">
+          <i class="fa-solid fa-phone fa-shake"></i> Appeler maintenant
+        </a>
+        <div class="urgence-features">
+          <div class="urgence-feature"><i class="fa-solid fa-clock"></i> Intervention &lt; 1h</div>
+          <div class="urgence-feature"><i class="fa-solid fa-moon"></i> Disponible la nuit</div>
+          <div class="urgence-feature"><i class="fa-solid fa-calendar-check"></i> 7j/7 weekends</div>
+          <div class="urgence-feature"><i class="fa-solid fa-euro-sign"></i> Devis avant intervention</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIE -->
+    <section class="realisations" id="realisations" aria-labelledby="real-title">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="tag-line tag-line-orange">Nos chantiers</span>
+          <h2 class="section-title" id="real-title">Nos réalisations récentes</h2>
+          <p class="section-subtitle">Chaque chantier est une fierté. Découvrez quelques-unes de nos réalisations à Charleroi et en région wallonne.</p>
+        </div>
+        <div class="galerie-grid fade-up">
+          <div class="galerie-item">
+            <img src="deer-energy-imgs/realisation-1.png" alt="Réalisation Deer Energy — Plomberie Charleroi" loading="lazy">
+            <div class="galerie-overlay"><span>Installation chaudière</span></div>
+            <span class="galerie-label">Réalisé</span>
+          </div>
+          <div class="galerie-item">
+            <img src="deer-energy-imgs/realisation-2.png" alt="Réalisation Deer Energy — Installation sanitaire Charleroi" loading="lazy">
+            <div class="galerie-overlay"><span>Pose douche italienne</span></div>
+          </div>
+          <div class="galerie-item">
+            <img src="deer-energy-imgs/realisation-3.png" alt="Réalisation Deer Energy — Charleroi" loading="lazy">
+            <div class="galerie-overlay"><span>Système ventilation VMC</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVANT / APRES -->
+    <section class="avant-apres-section" aria-labelledby="ba-title">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="tag-line tag-line-orange">Transformation</span>
+          <h2 class="section-title" id="ba-title">Avant / Après — Nos rénovations</h2>
+          <p class="section-subtitle">Faites glisser le curseur pour comparer l'état avant et après nos interventions.</p>
+        </div>
+        <div class="fade-up" style="max-width:700px;margin:40px auto 0;border-radius:12px;overflow:hidden;box-shadow:0 8px 40px rgba(0,0,0,0.16);">
+          <img src="deer-energy-imgs/avant-apres.png" alt="Avant / Après rénovation Deer Energy" style="width:100%;display:block;">
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMOIGNAGES MARQUEE -->
+    <section class="temoignages" id="temoignages" aria-labelledby="temoig-title">
+      <div class="temo-header fade-up">
+        <div class="section-header">
+          <span class="tag-line tag-line-orange">Avis clients</span>
+          <h2 class="section-title" id="temoig-title">Ce que disent nos clients</h2>
+          <p class="section-subtitle">Plus de 26 avis vérifiés sur Google. La confiance se construit chantier après chantier.</p>
+        </div>
+      </div>
+      <div class="testimonials-track-wrapper">
+        <div class="testimonials-track">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">L&#x27;électricien a réalisé un travail exemplaire, précis et parfaitement conforme aux normes. Son sens du détail, sa rigueur et sa capacité à expliquer clairement chaque étape inspirent une vraie confiance. Un professionnel sur qui l&#x27;on peut compter les yeux fermés.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta1">PP</div><div><strong>Patrick Palm</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Bonjour, je recommande Deer Energy sans hésiter. Fiable. Respect des engagements et de la parole donnée. Axé solutions et conseils pragmatiques. Travail excellent. Go go go.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta2">RA</div><div><strong>R A</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Equipe dynamique et réactive. Travail très soigné, rapidité d&#x27;intervention. Ceci dans les domaines de chauffage, électricité et plomberie.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta3">AH</div><div><strong>Axel HENRY</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Au top. Du travail propre et bien fait.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta4">FB</div><div><strong>Frédéric Bruyns</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Super équipe, très réactive. Top conseils. Rapport qualité prix parfait.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta5">FD</div><div><strong>Fred Delhaye</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Pro, rapide, connait son domaine et un travail impressionnant et impeccable. Je recommande fortement.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta6">GR</div><div><strong>Glenn Rampelberg</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Très bon travail. Pose d&#x27;une douche italienne et de la tuyauterie. Recontacté une deuxième fois pour un problème de fuite d&#x27;eau. Réglage rapide avec le sourire. Merci.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta1">VS</div><div><strong>Volcanox srl</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Pro, ponctuel, efficace</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta2">IL</div><div><strong>Ismael Laroussi</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Une entreprise qui offre un excellent service et des installations de qualité est précieuse, surtout lorsqu&#x27;il s&#x27;agit de besoins aussi essentiels que le chauffage et la plomberie.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta3">MM</div><div><strong>Martinos Martirosian</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Une chouette équipe qui donne de bons conseils.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta4">SN</div><div><strong>Sébastien Nguyen van</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <!-- DUPLICATE pour loop infinie -->
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">L&#x27;électricien a réalisé un travail exemplaire, précis et parfaitement conforme aux normes. Son sens du détail, sa rigueur et sa capacité à expliquer clairement chaque étape inspirent une vraie confiance. Un professionnel sur qui l&#x27;on peut compter les yeux fermés.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta1">PP</div><div><strong>Patrick Palm</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Bonjour, je recommande Deer Energy sans hésiter. Fiable. Respect des engagements et de la parole donnée. Axé solutions et conseils pragmatiques. Travail excellent. Go go go.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta2">RA</div><div><strong>R A</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Equipe dynamique et réactive. Travail très soigné, rapidité d&#x27;intervention. Ceci dans les domaines de chauffage, électricité et plomberie.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta3">AH</div><div><strong>Axel HENRY</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Au top. Du travail propre et bien fait.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta4">FB</div><div><strong>Frédéric Bruyns</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Super équipe, très réactive. Top conseils. Rapport qualité prix parfait.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta5">FD</div><div><strong>Fred Delhaye</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Pro, rapide, connait son domaine et un travail impressionnant et impeccable. Je recommande fortement.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta6">GR</div><div><strong>Glenn Rampelberg</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Très bon travail. Pose d&#x27;une douche italienne et de la tuyauterie. Recontacté une deuxième fois pour un problème de fuite d&#x27;eau. Réglage rapide avec le sourire. Merci.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta1">VS</div><div><strong>Volcanox srl</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Pro, ponctuel, efficace</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta2">IL</div><div><strong>Ismael Laroussi</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Une entreprise qui offre un excellent service et des installations de qualité est précieuse, surtout lorsqu&#x27;il s&#x27;agit de besoins aussi essentiels que le chauffage et la plomberie.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta3">MM</div><div><strong>Martinos Martirosian</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">Une chouette équipe qui donne de bons conseils.</p>
+            <div class="testimonial-author"><div class="testimonial-avatar ta4">SN</div><div><strong>Sébastien Nguyen van</strong><span>Avis Google vérifié</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZONE -->
+    <section class="zone" id="zone" aria-labelledby="zone-title">
+      <div class="container">
+        <div class="fade-up">
+          <span class="tag-line tag-line-orange">Zone couverte</span>
+          <h2 class="section-title" id="zone-title">Zone d'intervention</h2>
+          <p class="zone-text">Nous intervenons à Charleroi, Namur, Liège, Mons, Bruxelles et toute la région wallonne. Contactez-nous si votre commune ne figure pas dans la liste.</p>
+        </div>
+        <div class="zone-pills fade-up">
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Charleroi</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Namur</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Liège</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Mons</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Bruxelles</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Hainaut</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Brabant wallon</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Nivelles</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Wavre</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> La Louvière</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Fleurus</div>
+          <div class="zone-pill"><i class="fa-solid fa-circle-dot"></i> Gosselies</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEVIS -->
+    <section class="devis" id="devis" aria-labelledby="devis-title">
+      <div class="container">
+        <div class="devis-inner">
+          <div class="section-header fade-up" style="margin-bottom:32px;">
+            <span class="tag-line">100% gratuit</span>
+            <h2 class="section-title" id="devis-title">Demandez votre devis</h2>
+            <p class="section-subtitle" style="margin:0 auto;">Réponse garantie sous 2 heures ouvrées. Devis détaillé, sans engagement.</p>
+          </div>
+          <div class="devis-card fade-up">
+            <form id="devisForm" novalidate="">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="prenom">Prénom *</label>
+                  <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required="" autocomplete="given-name">
+                </div>
+                <div class="form-group">
+                  <label for="telephone">Téléphone *</label>
+                  <input type="tel" id="telephone" name="telephone" placeholder="06 XX XX XX XX" required="" autocomplete="tel">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="type">Type d'intervention *</label>
+                <select id="type" name="type" required="">
+                  <option value="" disabled="" selected="">Sélectionnez une prestation</option>
+                  <option value="installation-chaudiere">Installation chaudière</option>
+                  <option value="entretien-chauffage">Entretien / révision chauffage</option>
+                  <option value="ventilation">Ventilation / VMC</option>
+                  <option value="plomberie">Plomberie</option>
+                  <option value="electricite">Électricité</option>
+                  <option value="urgence">Dépannage urgent</option>
+                  <option value="autre">Autre</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Description de votre besoin</label>
+                <textarea id="message" name="message" placeholder="Décrivez brièvement votre projet ou problème..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit">
+                <i class="fa-solid fa-paper-plane"></i> Envoyer ma demande
+              </button>
+              <p class="form-note"><i class="fa-solid fa-circle-check"></i> Réponse sous 2h · Aucune information revendue · RGPD</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header fade-up" style="margin-bottom:36px;">
+          <span class="tag-line tag-line-orange">Questions fréquentes</span>
+          <h2 class="section-title" id="faq-title">Tout ce que vous voulez savoir</h2>
+        </div>
+        <div class="faq-list fade-up">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-question-text">Quel est le délai d'intervention pour une urgence chauffage ?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer"><p>Pour toute urgence chauffage ou plomberie (panne chaudière, fuite, problème électrique), nous garantissons une réponse rapide dans notre zone d'intervention. Notre équipe est disponible 7j/7, y compris les week-ends et jours fériés.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-question-text">Quels sont vos tarifs ?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer"><p>Nos tarifs varient selon la nature et la complexité de l'intervention. Nous pratiquons systématiquement le devis gratuit avant tout travail. Pas de mauvaise surprise : le prix annoncé est le prix facturé.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-question-text">Intervenez-vous le week-end et les jours fériés ?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer"><p>Oui, nous sommes disponibles 7j/7 et 365j/an pour les urgences. Les interventions planifiées sont généralement réalisées en semaine, mais nous pouvons nous adapter selon vos contraintes.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-question-text">Êtes-vous certifiés et assurés ?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer"><p>Absolument. Deer Energy est couverte par une assurance responsabilité civile professionnelle. Nous intervenons en toute conformité aux normes belges en vigueur pour le chauffage, la ventilation, la plomberie et l'électricité.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-question-text">Proposez-vous des devis gratuits ?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer"><p>Oui, le devis est totalement gratuit et sans engagement pour tous les travaux planifiés. Pour les urgences, un diagnostic rapide est réalisé sur place avant tout travail, avec accord écrit du client.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span class="faq-question-text">Quelles zones géographiques couvrez-vous ?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer"><p>Nous intervenons à Charleroi, Namur, Liège, Mons, Bruxelles et dans toute la région wallonne (Hainaut, Brabant wallon). Si votre commune ne figure pas, appelez-nous directement.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact" aria-label="Pied de page">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="deer-energy-imgs/logo-gold.png" alt="Deer Energy" style="height:64px;width:auto;">
+        </div>
+        <p>Expert chauffage, ventilation &amp; plomberie à Charleroi. Particuliers et professionnels.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="footer-social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer-social" aria-label="Google"><i class="fa-brands fa-google"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Installation Chaudière</a></li>
+          <li><a href="#services">Entretien Chauffage</a></li>
+          <li><a href="#services">Ventilation</a></li>
+          <li><a href="#services">Plomberie</a></li>
+          <li><a href="#services">Électricité</a></li>
+          <li><a href="#services">Dépannage Urgent</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#realisations">Nos réalisations</a></li>
+          <li><a href="#temoignages">Avis clients</a></li>
+          <li><a href="#zone">Zone d'intervention</a></li>
+          <li><a href="#devis">Devis gratuit</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><a href="tel:+32 487 59 95 45">+32 487 59 95 45</a></div>
+        <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><a href="mailto:contact@deer-energy.be">contact@deer-energy.be</a></div>
+        <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Charleroi, Belgique</span></div>
+        <div class="footer-horaires"><strong>Horaires :</strong><br>Lun-Ven: 7h30-18h / Sam: 8h-13h</div>
+        <div style="margin-top: 1.5rem; border-radius: 0.75rem; overflow: hidden;">
+          <iframe src="https://maps.google.com/maps?q=Charleroi+Belgium&amp;output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2025 Deer Energy — Tous droits réservés</p>
+      <div class="footer-legal">
+        <a href="#">Mentions légales</a>
+        <a href="#">Politique de confidentialité</a>
+        <a href="#">CGV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Header hide on scroll
+    let lastScroll = 0;
+    const header = document.getElementById('mainHeader');
+    window.addEventListener('scroll', () => {
+      const cur = window.scrollY;
+      if (cur > lastScroll && cur > 80) { header.classList.add('hidden'); }
+      else { header.classList.remove('hidden'); }
+      lastScroll = cur;
+    }, { passive: true });
+
+    // Hamburger menu
+    const hamburger = document.getElementById('hamburgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const closeBtn = document.getElementById('closeMenuBtn');
+    function openMenu() { mobileMenu.classList.add('open'); hamburger.classList.add('open'); hamburger.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; }
+    function closeMenu() { mobileMenu.classList.remove('open'); hamburger.classList.remove('open'); hamburger.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }
+    hamburger.addEventListener('click', () => { mobileMenu.classList.contains('open') ? closeMenu() : openMenu(); });
+    hamburger.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hamburger.click(); } });
+    closeBtn.addEventListener('click', closeMenu);
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+
+    // Services slider dots
+    const servicesSlider = document.getElementById('servicesSlider');
+    const serviceDots = document.getElementById('serviceDots');
+    if (servicesSlider && serviceDots) {
+      const cards = servicesSlider.querySelectorAll('.service-card');
+      cards.forEach((_, i) => {
+        const dot = document.createElement('span');
+        dot.className = 'dot' + (i === 0 ? ' active' : '');
+        serviceDots.appendChild(dot);
+      });
+      servicesSlider.addEventListener('scroll', () => {
+        const idx = Math.round(servicesSlider.scrollLeft / (servicesSlider.scrollWidth / cards.length));
+        serviceDots.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('active', i === idx));
+      }, { passive: true });
+    }
+
+    // Before/After slider
+    const baSlider = document.getElementById('baSlider');
+    const baLine = document.getElementById('baLine');
+    const baHandle = document.getElementById('baHandle');
+    const beforeWrapper = document.querySelector('.before-wrapper');
+    if (baSlider && beforeWrapper) {
+      baSlider.addEventListener('input', (e) => {
+        const val = e.target.value;
+        beforeWrapper.style.clipPath = 'inset(0 ' + (100 - val) + '% 0 0)';
+        baLine.style.left = val + '%';
+        baHandle.style.left = val + '%';
+      });
+    }
+
+    // Counter animation
+    function animateCounters() {
+      document.querySelectorAll('.counter-number').forEach(el => {
+        const target = parseFloat(el.dataset.target) || 0;
+        const suffix = el.dataset.suffix || '';
+        const isDecimal = el.dataset.decimal === 'true';
+        const duration = 1800;
+        const step = 16;
+        const increments = Math.ceil(duration / step);
+        const inc = target / increments;
+        let cur = 0;
+        const timer = setInterval(() => {
+          cur = Math.min(cur + inc, target);
+          el.textContent = (isDecimal ? cur.toFixed(1) : Math.floor(cur)) + suffix;
+          if (cur >= target) clearInterval(timer);
+        }, step);
+      });
+    }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    const countersEl = document.querySelector('.counters');
+    if (countersEl) {
+      const counterObs = new IntersectionObserver((entries) => {
+        if (entries[0].isIntersecting) { animateCounters(); counterObs.disconnect(); }
+      }, { threshold: 0.3 });
+      counterObs.observe(countersEl);
+    }
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+      });
+    });
+
+    // Form submit
+    const devisForm = document.getElementById('devisForm');
+    if (devisForm) {
+      devisForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btn = devisForm.querySelector('[type="submit"]');
+        btn.textContent = 'Demande envoyée !';
+        btn.style.background = '#22C55E';
+        btn.disabled = true;
+      });
+    }
+  </script>
+
+
+</body></html>
